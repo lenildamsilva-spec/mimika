@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101114">
+
+<title>Suporte RGE/CPFL - Central de Atendimento</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --red: #ed1018;
+    --dark: #101114;
+    --green: #16a34a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f7f9;
+    color: #171717;
+    min-height: 100vh;
+}
+
+header {
+    height: 70px;
+    background: var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.logo {
+    color: white;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.header-info {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    min-height: 235px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 35px 20px;
+    background:
+        radial-gradient(circle at 80% 30%, rgba(237,16,24,.35), transparent 35%),
+        linear-gradient(120deg,#17181d,#292a31,#111216);
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #666;
+    border-radius: 30px;
+    color: white;
+    font-size: 11px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(27px,4vw,42px);
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--red);
+}
+
+.hero p {
+    color: #bbb;
+    margin-top: 13px;
+    font-size: 14px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 25px 70px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading small {
+    color: var(--red);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: 29px;
+    margin-top: 10px;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 17px;
+}
+
+.service-card {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(110deg,#ed1018,#d90911);
+    min-height: 86px;
+    border-radius: 12px;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    transition: .3s;
+    box-shadow: 0 5px 15px rgba(220,0,0,.10);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(220,0,0,.25);
+}
+
+.service-icon {
+    width: 47px;
+    height: 47px;
+    flex-shrink: 0;
+    background: rgba(255,255,255,.17);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.service-info {
+    flex: 1;
+}
+
+.service-info h3 {
+    font-size: 15px;
+}
+
+.service-info p {
+    font-size: 11px;
+    margin-top: 5px;
+    color: #ffe0e0;
+}
+
+.arrow {
+    font-size: 24px;
+}
+
+.whatsapp-card {
+    background: linear-gradient(110deg,#128c45,#20c968);
+    box-shadow: 0 5px 15px rgba(18,140,69,.15);
+}
+
+.whatsapp-card:hover {
+    background: linear-gradient(110deg,#087a39,#16a34a);
+}
+
+footer {
+    background: #111216;
+    color: #aaa;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 12px;
+}
+
+footer strong {
+    color: white;
+}
+
+.footer-line {
+    width: 40px;
+    height: 3px;
+    background: var(--red);
+    margin: 0 auto 15px;
+}
+
+@media(max-width:650px) {
+    header {
+        height: 62px;
+        padding: 0 20px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .header-info {
+        display: none;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 40px 18px 55px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        Suporte <span>RGE/CPFL</span>
+    </div>
+
+    <div class="header-info">
+        CENTRAL DE SERVIÇOS
+    </div>
+</header>
+
+<section class="hero">
+    <div>
+        <div class="hero-label">⚡ Atendimento digital</div>
+
+        <h1>
+            Energia para conectar.<br>
+            <span>Soluções para você.</span>
+        </h1>
+
+        <p>
+            Acesse nossos serviços de forma rápida e simples.
+        </p>
+    </div>
+</section>
+
+<main>
+
+    <div class="section-heading">
+        <small>Portal de atendimento</small>
+        <h2>Central de Atendimento</h2>
+        <p>Escolha o serviço desejado para iniciar uma conversa.</p>
+    </div>
+
+    <div class="services">
+
+        <a href="#" class="service-card" data-service="Religação">
+            <div class="service-icon">⚡</div>
+            <div class="service-info">
+                <h3>Religação</h3>
+                <p>Solicite atendimento para religação.</p>
+            </div>
+            <div class="arrow">›</div>
+        </a>
+
+        <a href="#" class="service-card" data-service="2ª via de conta">
+            <div class="service-icon">📄</div>
+            <div class="service-info">
+                <h3>2ª via</h3>
+                <p>Solicite sua segunda via.</p>
+            </div>
+            <div class="arrow">›</div>
+        </a>
+
+        <a href="#" class="service-card" data-service="Negociação de dívidas">
+            <div class="service-icon">🤝</div>
+            <div class="service-info">
+                <h3>Negociação de dívidas</h3>
+                <p>Consulte opções de negociação.</p>
+            </div>
+            <div class="arrow">›</div>
+        </a>
+
+        <a href="#" class="service-card" data-service="Fatura digital">
+            <div class="service-icon">📩</div>
+            <div class="service-info">
+                <h3>Fatura digital</h3>
+                <p>Solicite informações sobre fatura digital.</p>
+            </div>
+            <div class="arrow">›</div>
+        </a>
+
+        <a href="#" class="service-card" data-service="Pagamento via Pix">
+            <div class="service-icon">💰</div>
+            <div class="service-info">
+                <h3>Pagamento via Pix</h3>
+                <p>Consulte informações de pagamento.</p>
+            </div>
+            <div class="arrow">›</div>
+        </a>
+
+        <a href="#" class="service-card whatsapp-card" data-service="Atendimento geral">
+            <div class="service-icon">💬</div>
+            <div class="service-info">
+                <h3>Atendimento pelo WhatsApp</h3>
+                <p>Fale diretamente pelo WhatsApp.</p>
+            </div>
+            <div class="arrow">›</div>
+        </a>
+
+    </div>
+
+</main>
+
+<footer>
+    <div class="footer-line"></div>
+    <strong>Suporte RGE/CPFL</strong>
+    <p style="margin-top:8px">
+        Portal demonstrativo de acesso a serviços.
+    </p>
+    <p style="margin-top:8px">
+        Consulte os canais oficiais da concessionária.
+    </p>
+</footer>
+
+<script>
+
+/* ==================================
+   CONFIGURAÇÃO ÚNICA DO WHATSAPP
+   ALTERE SOMENTE ESTA LINHA
+================================== */
+
+const NUMERO_WHATSAPP = "558582397716";
+
+/* ==================================
+   NÃO PRECISA ALTERAR OS BOTÕES
+================================== */
+
+document.querySelectorAll("[data-service]").forEach(botao => {
+
+    botao.addEventListener("click", function(event) {
+
+        event.preventDefault();
+
+        const servico = this.dataset.service;
+
+        const mensagem =
+            `Olá! Gostaria de atendimento sobre: ${servico}.\n\n` +
+            `Poderia me ajudar, por favor?`;
+
+        const link =
+            `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(mensagem)}`;
+
+        window.open(link, "_blank", "noopener,noreferrer");
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
